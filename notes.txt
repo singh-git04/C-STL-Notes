@@ -1,0 +1,83 @@
+Containers 
+Algorithms
+Functions 
+Iterators
+
+
+1. pair (utility library) Done
+2. vectors
+    - initialisation - Done
+    - push_back
+    - front           gives firsrt element        cout<< vec.front(); 
+    - back-           gives last element          cout<< vec.back();       
+    -pop_back         drops the last element      cout<< vec.pop_back(); 
+    -iterator
+    -for each 
+
+    -erase                      // vec.erase(vec.begin() + 1,vec.end()-3);    //  print using loop
+    
+    - at (access element)         // cout<< vec[4]; cout<<endl;
+                                 // cout<< vec.at(3);
+    -size  
+
+    -clear  
+    -swap 
+    -insert                     // vec.insert(vec.begin() +3 ,2);
+
+3. list  // works exactly like vector with all the property
+    -push_front/emplace_front
+    -front
+4. deque  
+5. stack (lifo)           
+    -push / emplace
+    -top
+    -pop
+    -size
+    -swap
+    -empty
+6. Queue (fifo)
+    -push / emplace
+    -top
+    -pop
+    -size
+    -swap
+    -empty
+7. Priority Queue (Internally heap)
+    -top
+    -pop
+    -push/emplace
+    -empty
+    -size
+8. Set Container 
+    -insert/emplace
+    -find()
+    -erase (iterator, element, (it1, it2))
+    -cout          // check element is their? 
+    -lower_bound
+    -upper_bound
+9. multiset 
+    -insert
+    -erase
+10. unordered_set (lower_bound and ub does not works)
+11. map
+    -insert / emplace / map[key] = value
+    -empty
+    -size
+    -lower_bound
+    -upper_bound
+    -unordered_map
+12. multimap
+    -equal_range             // equal_range gives range of element
+13. Functions and Algorithms
+    -sort
+    -accumulate
+    -count
+    -find
+    -comparator
+    -next_permutation
+    -max_element
+    -reverse
+    -pow
+
+    
+
